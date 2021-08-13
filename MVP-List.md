@@ -9,6 +9,7 @@ or do we just have a compile button at the end and display later?
 
 5 Instructions page on how to make the recipe that they choose
 
+6 BONUS - save recipes to favorites list for user
 
 
 
