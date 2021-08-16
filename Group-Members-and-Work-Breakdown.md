@@ -2,17 +2,21 @@
 ### Kiet
 * Set up components and pages for the incoming data
 * Link the ingredients to their own show page
-### Joshua and Luca
-* Layout API routes
+### Joshua
 * Add Ingredient, Recipe, User- Models and Schema 
 * Seed ingredients and recipes
+### Luca
+* Layout API routes
+* User Auth
 # 8/17/2021
 ### Kiet 
 * Link the recipes to their own show page
 * Style ingredients and recipe pages
-### Joshua and Luca
+### Joshua
 * Implement recipe, user, ingredient validations
 * Complete API routes to database queries/ response builders
+### Luca
+* Work on validations
 # 8/18/2021
 ### Kiet
 * Work on filtering recipes from ingredients chosen.
