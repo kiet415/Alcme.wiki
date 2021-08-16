@@ -7,9 +7,11 @@
 * Link the recipes to their own show page
 * Style ingredients and recipe pages
 # 8/18/2021
+### Kiet
 * Work on filtering recipes from ingredients chosen.
 * Allow users to create/delete/edit their own recipes.
 # 8/19/2021
+### Kiet
 * Work on bonus other filters
 * Style all the pages.
 # 8/20/2021
