@@ -2,7 +2,7 @@
 * Users can sign up, log in, and log out.
 
 2. Ingredients index/show page
-* Home page will display all ingredients.
+* Home page displays all ingredients.
 * Clicking on an ingredient will take you to the ingredient's nutrition page.
 
 3. Recipes
